@@ -30,7 +30,7 @@
 
 **Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=ts,react,vue,nodejs,python,go,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,react,nodejs,python&theme=dark" />
 
 <br/><br/>
 
