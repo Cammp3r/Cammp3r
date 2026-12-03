@@ -21,6 +21,9 @@
   <a href="https://t.me/ge0gen">
     <img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=00F5D4" />
   </a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID">
+    <img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=00F5D4" />
+  </a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=FE428E" />
   </a>
@@ -28,7 +31,7 @@
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" />
   </a>
   <a href="https://YOUR_WEBSITE.com">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FE428E" />
+    <img src="https://img.shields.io/badge/My_poject-0d1117?style=for-the-badge&logo=vercel&logoColor=FE428E" />
   </a>
 </div>
 
@@ -76,5 +79,3 @@
 </div>
 
 <br/>
-
-
