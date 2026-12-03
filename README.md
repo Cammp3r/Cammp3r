@@ -1,9 +1,9 @@
 <div align="center">
   <h1>Cammp3r</h1>
   <p>
-    <img src="https://img.shields.io/badge/Fullstack_Developer-0d1117?style=for-the-badge&color=00F5D4&labelColor=141321" />
-    <img src="https://img.shields.io/badge/Data_Analytics-0d1117?style=for-the-badge&color=FE428E&labelColor=141321" />
-    <img src="https://img.shields.io/badge/Backend_%26_ML-0d1117?style=for-the-badge&color=00F5D4&labelColor=141321" />
+    <img src="https://img.shields.io/badge/Fullstack_Developer-1b3a4b?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Data_Analytics-3b2238?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Backend_%26_ML-1f2937?style=for-the-badge" />
   </p>
 </div>
 
