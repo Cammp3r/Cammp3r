@@ -1,20 +1,21 @@
 <div align="center">
   <h1>Cammp3r</h1>
   <p>
-    <img src="[invalid URL]" alt="Typing SVG" />
+    <img src="https://img.shields.io/badge/Fullstack_Developer-0d1117?style=for-the-badge&color=00F5D4&labelColor=141321" />
+    <img src="https://img.shields.io/badge/Backend_%26_AI_Engineer-0d1117?style=for-the-badge&color=FE428E&labelColor=141321" />
   </p>
 </div>
 
 <br/>
 
-### Про мене
+### ⚡ Про мене
 - Фокус: **Fullstack-архітектура, Backend та ML/AI**
 - У розробці ціную чистий код, надійність і продуманий UX
 - Завжди відкритий до цікавих проєктів і технічних дискусій
 
 <br/>
 
-### Зв'язатися зі мною
+### 🌐 Зв'язатися зі мною
 
 <div align="center">
   <a href="https://t.me/ge0gen">
@@ -36,7 +37,7 @@
 
 <br/>
 
-### Технологічний стек
+### 🛠 Технологічний стек
 
 <div align="center">
 
@@ -54,19 +55,15 @@
 
 <br/>
 
-### Статистика GitHub
+### 📊 Статистика GitHub
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Cammp3r&theme=radical&hide_border=true&background=0d1117&ring=fe428e&fire=00f5d4&currStreakLabel=00f5d4" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Cammp3r&bg_color=0d1117&color=00f5d4&line=fe428e&point=00f5d4&area=true&hide_border=true" />
-</div>
-
 <br/>
 
-### Активність (змійка комітів)
+### 🐍 Активність (змійка комітів)
 
 <div align="center">
   <picture>
