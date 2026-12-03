@@ -3,16 +3,12 @@
 [![Header](https://img.shields.io/badge/discord-E0FFFF?style=for-the-badge&logo=discord&logoColor=DA70D6)](https://discordapp.com/users/438712885854863360/)
 [![Header](https://img.shields.io/badge/telegram-E0FFFF?style=for-the-badge&logo=telegram&logoColor=DA70D6)](https://t.me/ge0gen)
 
-<!-- Якщо завантажите згенерований банер у репозиторій як banner.png, розкоментуйте рядок нижче і видаліть capsule-render -->
-<!-- <p align="center"><img src="./banner.png" width="100%" alt="Cyberpunk Banner" /></p> -->
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:fe428e,100:00f5d4&height=190&section=header&text=YOUR_USERNAME&fontSize=52&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=Fullstack%20%E2%80%A2%20Backend%20%E2%80%A2%20ML%20%26%20AI&descAlignY=58&descSize=18" width="100%" />
+  <h1>Привіт, я YOUR_USERNAME</h1>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=00F5D4&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%26+AI+Engineer;Frontend+%E2%86%92+React+%7C+Vue+%7C+TypeScript;Backend+%E2%86%92+Python+%7C+Go+%7C+Node.js+%7C+Java;Створюю+масштабовані+системи+та+ML-моделі" alt="Typing SVG" />
+  </p>
 </div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=00F5D4&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%26+AI+Engineer;Frontend+%E2%86%92+React+%7C+Vue+%7C+TypeScript;Backend+%E2%86%92+Python+%7C+Go+%7C+Node.js+%7C+Java;Створюю+масштабовані+системи+та+ML-моделі" alt="Typing SVG" />
-</p>
 
 <br/>
 
