@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Cammp3r</h1>
   <p>
-    <img src="https://img.shields.io/badge/Fullstack_Developer-0d1117?style=for-the-badge&color=00F5D4&labelColor=black" />
+    <img src="https://img.shields.io/badge/Fullstack_Developer-0d1117?style=for-the-badge&color=00F5D4&labelColor=000000" />
     <img src="https://img.shields.io/badge/Backend_%26_AI_Engineer-0d1117?style=for-the-badge&color=FE428E&labelColor=141321" />
   </p>
 </div>
