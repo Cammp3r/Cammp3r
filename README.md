@@ -3,7 +3,7 @@
 [![Header](https://img.shields.io/badge/discord-E0FFFF?style=for-the-badge&logo=discord&logoColor=DA70D6)](https://discordapp.com/users/438712885854863360/)
 [![Header](https://img.shields.io/badge/telegram-E0FFFF?style=for-the-badge&logo=telegram&logoColor=DA70D6)](https://t.me/ge0gen)
 
-<!-- Если загрузите картинку выше в репозиторий как banner.png, раскомментируйте строку ниже и удалите capsule-render -->
+<!-- Якщо завантажите згенерований банер у репозиторій як banner.png, розкоментуйте рядок нижче і видаліть capsule-render -->
 <!-- <p align="center"><img src="./banner.png" width="100%" alt="Cyberpunk Banner" /></p> -->
 
 <div align="center">
@@ -11,30 +11,30 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=00F5D4&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%26+AI+Engineer;Frontend+%E2%86%92+React+%7C+Vue+%7C+TypeScript;Backend+%E2%86%92+Python+%7C+Go+%7C+Node.js+%7C+Java;Building+scalable+systems+%26+ML+models" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=00F5D4&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%26+AI+Engineer;Frontend+%E2%86%92+React+%7C+Vue+%7C+TypeScript;Backend+%E2%86%92+Python+%7C+Go+%7C+Node.js+%7C+Java;Створюю+масштабовані+системи+та+ML-моделі" alt="Typing SVG" />
 </p>
 
 <br/>
 
-### ⚡ О себе
-- 🔭 Сейчас работаю над **[название проекта / продукта]**
-- 🧠 Фокус: **Fullstack-архитектура, высоконагруженный Backend и ML/AI**
-- ⚙️ В разработке ценю чистый код, предсказуемость и сильный UX
-- 💬 Всегда открыт к интересным проектам и техническим дискуссиям
+### ⚡ Про мене
+- 🔭 Зараз працюю над **[назва проєкту / продукту]**
+- 🧠 Фокус: **Fullstack-архітектура, високонавантажений Backend та ML/AI**
+- ⚙️ У розробці ціную чистий код, надійність і продуманий UX
+- 💬 Завжди відкритий до цікавих проєктів і технічних дискусій
 
 <br/>
 
-### 🛠 Технологический стек
+### 🛠 Технологічний стек
 
 <div align="center">
 
 **Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=ts,react,nodejs,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,react,vue,nodejs,python,go,java&theme=dark" />
 
 <br/><br/>
 
-**ML / AI & Инфраструктура**
+**ML / AI та Інфраструктура**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,docker,linux,git&theme=dark" />
 
@@ -55,7 +55,7 @@
 
 <br/>
 
-### 🐍 Активность (змейка коммитов)
+### 🐍 Активність (змійка комітів)
 
 <div align="center">
   <picture>
@@ -67,7 +67,7 @@
 
 <br/>
 
-### 🌐 Связаться со мной
+### 🌐 Зв'язатися зі мною
 
 <div align="center">
   <a href="https://t.me/YOUR_TELEGRAM">
@@ -83,4 +83,3 @@
     <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FE428E" />
   </a>
 </div>
-</p>
