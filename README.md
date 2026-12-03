@@ -2,16 +2,18 @@
   <h1>Cammp3r</h1>
   <p>
     <img src="https://img.shields.io/badge/Fullstack_Developer-0d1117?style=for-the-badge&color=00F5D4&labelColor=141321" />
-    <img src="https://img.shields.io/badge/Backend_%26_AI_Engineer-0d1117?style=for-the-badge&color=FE428E&labelColor=141321" />
+    <img src="https://img.shields.io/badge/Data_Analytics-0d1117?style=for-the-badge&color=FE428E&labelColor=141321" />
+    <img src="https://img.shields.io/badge/Backend_%26_ML-0d1117?style=for-the-badge&color=00F5D4&labelColor=141321" />
   </p>
 </div>
 
 <br/>
 
 ### ⚡ Про мене
-- Фокус: **Fullstack-архітектура, Backend та ML/AI**
-- У розробці ціную чистий код, надійність і продуманий UX
-- Завжди відкритий до цікавих проєктів і технічних дискусій
+- 💼 Відкритий до пропозицій у напрямах **Data Analytics, Fullstack / Backend та ML/AI**
+- 📊 Працюю з **аналізом даних, SQL-запитами, метриками та візуалізацією**
+- 🧠 Фокус: **перетворюю дані на зрозумілі рішення та будую надійні вебсервіси**
+- 💬 Завжди відкритий до цікавих проєктів і технічних дискусій
 
 <br/>
 
