@@ -21,13 +21,13 @@
 
 **Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=ts,react,vue,nodejs,python,go,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,python&theme=dark" />
 
 <br/><br/>
 
 **ML / AI та Інфраструктура**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,docker,linux,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,docker,linux,git&theme=dark" />
 
 </div>
 
