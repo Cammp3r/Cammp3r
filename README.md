@@ -1,10 +1,5 @@
-## Контакти:
-
-[![Header](https://img.shields.io/badge/discord-E0FFFF?style=for-the-badge&logo=discord&logoColor=DA70D6)](https://discordapp.com/users/438712885854863360/)
-[![Header](https://img.shields.io/badge/telegram-E0FFFF?style=for-the-badge&logo=telegram&logoColor=DA70D6)](https://t.me/ge0gen)
-
 <div align="center">
-  <h1>Привіт, я YOUR_USERNAME</h1>
+  <h1>Cammp3r</h1>
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=00F5D4&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%26+AI+Engineer;Frontend+%E2%86%92+React+%7C+Vue+%7C+TypeScript;Backend+%E2%86%92+Python+%7C+Go+%7C+Node.js+%7C+Java;Створюю+масштабовані+системи+та+ML-моделі" alt="Typing SVG" />
   </p>
@@ -41,12 +36,12 @@
 ### 📊 Статистика GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=fe428e&icon_color=00f5d4" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=fe428e" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cammp3r&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=fe428e&icon_color=00f5d4" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cammp3r&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=fe428e" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0d1117&ring=fe428e&fire=00f5d4&currStreakLabel=00f5d4" />
+  <img src="https://streak-stats.demolab.com?user=Cammp3r&theme=radical&hide_border=true&background=0d1117&ring=fe428e&fire=00f5d4&currStreakLabel=00f5d4" />
 </div>
 
 <br/>
@@ -55,9 +50,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
