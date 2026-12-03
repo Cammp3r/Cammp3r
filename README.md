@@ -21,16 +21,16 @@
   <a href="https://t.me/ge0gen">
     <img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=00F5D4" />
   </a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID">
+  <a href="https://discord.com/users/438712885854863360">
     <img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=00F5D4" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/георгій-антонюк-370020383/)">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=FE428E" />
   </a>
   <a href="mailto:geogen2007@gmai.com">
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" />
   </a>
-  <a href="https://YOUR_WEBSITE.com">
+  <a href="https://gihldihja-decora.ua">
     <img src="https://img.shields.io/badge/My_poject-0d1117?style=for-the-badge&logo=vercel&logoColor=FE428E" />
   </a>
 </div>
