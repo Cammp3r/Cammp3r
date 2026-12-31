@@ -1,78 +1,18 @@
 <div align="center">
-  <h1>Cammp3r</h1>
-  <p>
-    <img src="https://img.shields.io/badge/Fullstack_Developer-1b3a4b?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Data_Analytics-3b2238?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Backend_%26_ML-1f2937?style=for-the-badge" />
-  </p>
-</div>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/camp-dusk.svg" />
+  <img width="100%" alt="Pixel-art campsite: a tent with a coder inside, a campfire, a cat and the name CAMMP3R under a starry sky" src="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/camp-night.svg" />
+</picture>
 
-### ⚡ Про мене
--  Відкритий до пропозицій у напрямах **Fullstack / Backend / Data Analytics та ML/AI**
--  Працюю з **аналізом даних, SQL-запитами, метриками та візуалізацією**
--  Фокус: **перетворюю дані на зрозумілі рішення та будую надійні вебсервіси**
--  Завжди відкритий до цікавих проєктів і технічних дискусій
+<sub>Each star is a day I contributed on GitHub in the past year. The moon is in tonight's phase, and the fire grows when I have a busy week.</sub>
 
-<br/>
+I'm George, a software engineering student from Kyiv. I write Python backends and small tools that take over boring jobs: [accepting CS2 matches](https://github.com/Cammp3r/CS2-Match-Bot), [finding businesses without a website](https://github.com/Cammp3r/site-leads), [making Rust skins](https://github.com/Cammp3r/rust-skin-maker-claude-skill).<br/>
+Open to backend, fullstack and data roles.
 
-### 🌐 Зв'язатися зі мною
-
-<div align="center">
-  <a href="https://t.me/ge0gen">
-    <img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=00F5D4" />
-  </a>
-  <a href="https://discord.com/users/438712885854863360">
-    <img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=00F5D4" />
-  </a>
-  <a href="https://www.linkedin.com/in/%D0%B3%D0%B5%D0%BE%D1%80%D0%B3%D1%96%D0%B9-%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%D1%8E%D0%BA-370020383/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=FE428E" />
-  </a>
-  <a href="mailto:geogen2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" />
-  </a>
-  <a href="https://gihldihja-decora.ua">
-    <img src="https://img.shields.io/badge/My_project-0d1117?style=for-the-badge&logo=vercel&logoColor=FE428E" />
-  </a>
-</div>
-
-<br/>
-
-### 🛠 Технологічний стек
-
-<div align="center">
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,python&theme=dark" />
-
-<br/><br/>
-
-**ML / AI та Інфраструктура**
-
-<img src="https://skillicons.dev/icons?i=postgres,docker,linux,git&theme=dark" />
+<a href="https://t.me/ge0gen"><img width="160" alt="Telegram" src="signs/telegram.svg" /></a>
+<a href="https://discord.com/users/438712885854863360"><img width="160" alt="Discord" src="signs/discord.svg" /></a>
+<a href="https://www.linkedin.com/in/%D0%B3%D0%B5%D0%BE%D1%80%D0%B3%D1%96%D0%B9-%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%D1%8E%D0%BA-370020383/"><img width="160" alt="LinkedIn" src="signs/linkedin.svg" /></a>
+<a href="mailto:geogen2007@gmail.com"><img width="160" alt="Email" src="signs/email.svg" /></a>
 
 </div>
-
-<br/>
-
-### 📊 Статистика GitHub
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Cammp3r&theme=radical&hide_border=true&background=0d1117&ring=fe428e&fire=00f5d4&currStreakLabel=00f5d4" />
-</div>
-
-<br/>
-
-### 🐍 Активність (змійка комітів)
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Cammp3r/Cammp3r/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
-<br/>
